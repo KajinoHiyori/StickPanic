@@ -1,0 +1,582 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="ソース ファイル">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="ヘッダー ファイル">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="リソース ファイル">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="enemy">
+      <UniqueIdentifier>{b6c8ca25-355d-4bb2-99c2-01fee1df5ead}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="enemy\cpp">
+      <UniqueIdentifier>{58853e1a-30ac-4357-87c2-1ea32b85ea6d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="enemy\h">
+      <UniqueIdentifier>{7f2d92f4-3459-4fa7-817a-7b6dc783ab86}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="player">
+      <UniqueIdentifier>{1210ea32-3d4a-42c5-9084-88c85ea2ae03}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="player\cpp">
+      <UniqueIdentifier>{a66a3112-54db-4194-ba18-0d49bf5dfd1d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="player\h">
+      <UniqueIdentifier>{a4f115d5-2b26-460b-a472-af559de57250}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="object">
+      <UniqueIdentifier>{3bc2485f-38d5-4929-9651-6b33c6e576da}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="object\inheritance">
+      <UniqueIdentifier>{d2fb5114-865f-4a0b-b93d-f9779cef27a4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="object\not inheritance">
+      <UniqueIdentifier>{d4bf61d8-2755-41a3-af15-aa5ce4d3a9cf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="object\inheritance\cpp">
+      <UniqueIdentifier>{e4808038-5cda-407f-ade1-2a4c17d2ad4d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="object\inheritance\h">
+      <UniqueIdentifier>{9cfca8a9-aba9-4598-866c-f8363649cab5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="object\not inheritance\cpp">
+      <UniqueIdentifier>{c043fd26-e1eb-442b-8533-acdb91d7aa79}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="object\not inheritance\h">
+      <UniqueIdentifier>{745ce9c4-1488-4c36-862b-cb445b47ff47}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="scene">
+      <UniqueIdentifier>{171c73ae-cb3f-4694-9945-1f3f5dbdb818}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="scene\cpp">
+      <UniqueIdentifier>{1935b158-3020-4afb-865c-a3de0a029cfd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="scene\h">
+      <UniqueIdentifier>{c1e92952-2250-4a5c-93c0-315a8c748209}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ui">
+      <UniqueIdentifier>{ff6d6af9-f9ab-4117-88a6-5c996238f1d5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ui\cpp">
+      <UniqueIdentifier>{d007a774-5fce-4e6a-9042-bc8445e3f758}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="ui\h">
+      <UniqueIdentifier>{b3f2ed08-2739-46b3-b7d8-e0d31e765ff2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="mesh">
+      <UniqueIdentifier>{9ded4411-3d9f-418b-b7ea-86339a430e70}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="mesh\cpp">
+      <UniqueIdentifier>{9e359b0b-beba-4e46-a2fc-229f00a36a74}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="mesh\h">
+      <UniqueIdentifier>{fd493056-3fa7-41e7-996b-cc7e807500c3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="visual effect">
+      <UniqueIdentifier>{8e40849d-ebdf-436b-b38a-6965e58a6a1b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="visual effect\cpp">
+      <UniqueIdentifier>{288c8f54-ee51-4973-ae14-39855538d96c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="visual effect\h">
+      <UniqueIdentifier>{8d123a76-6e12-4ddf-8d48-012fc8f45534}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="event">
+      <UniqueIdentifier>{fcb00921-f62f-4db5-ad94-274cb8f57770}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="event\cpp">
+      <UniqueIdentifier>{15c0c253-f544-4042-bc09-fe1e8f6590d0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="event\h">
+      <UniqueIdentifier>{6d9b58bc-3b34-492d-a53c-99d5fbf58d0a}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="main">
+      <UniqueIdentifier>{9c4fe851-08bf-4149-a61f-9b0d7c6921cd}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="main\cpp">
+      <UniqueIdentifier>{b57b20ff-3fca-476a-930a-c936697989f4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="main\h">
+      <UniqueIdentifier>{7a3cddab-27cb-482b-8bfa-c8c9fb81790b}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="enemy.cpp">
+      <Filter>enemy\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="enemy_bomb.cpp">
+      <Filter>enemy\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="enemy_burning.cpp">
+      <Filter>enemy\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="enemy_escapist.cpp">
+      <Filter>enemy\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="enemy_patrol.cpp">
+      <Filter>enemy\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="enemy_running.cpp">
+      <Filter>enemy\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="baseplayer.cpp">
+      <Filter>player\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="leftplayer.cpp">
+      <Filter>player\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="rightplayer.cpp">
+      <Filter>player\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="triangle.cpp">
+      <Filter>player\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="object.cpp">
+      <Filter>object\inheritance\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="object2D.cpp">
+      <Filter>object\inheritance\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="object2DAnim.cpp">
+      <Filter>object\inheritance\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="object3D.cpp">
+      <Filter>object\inheritance\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="objectBillboard.cpp">
+      <Filter>object\inheritance\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="objectBillboardAnim.cpp">
+      <Filter>object\inheritance\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="objectX.cpp">
+      <Filter>object\inheritance\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="polygon2D.cpp">
+      <Filter>object\not inheritance\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="polygon3D.cpp">
+      <Filter>object\not inheritance\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="number2D.cpp">
+      <Filter>object\not inheritance\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="number3D.cpp">
+      <Filter>object\not inheritance\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="game.cpp">
+      <Filter>scene\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="result.cpp">
+      <Filter>scene\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="scene.cpp">
+      <Filter>scene\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="title.cpp">
+      <Filter>scene\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="ranking.cpp">
+      <Filter>scene\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="credit.cpp">
+      <Filter>scene\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="tutorial.cpp">
+      <Filter>scene\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="creditUI.cpp">
+      <Filter>ui\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="gameUI.cpp">
+      <Filter>ui\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="gamesetUI.cpp">
+      <Filter>ui\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="generatorUI.cpp">
+      <Filter>ui\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="lifeUI.cpp">
+      <Filter>ui\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="rankingUI.cpp">
+      <Filter>ui\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="titleUI.cpp">
+      <Filter>ui\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="tutorialUI.cpp">
+      <Filter>ui\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="meshwall.cpp">
+      <Filter>mesh\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="meshcylinder.cpp">
+      <Filter>mesh\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="meshfield.cpp">
+      <Filter>mesh\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="model.cpp">
+      <Filter>object\not inheritance\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="motion.cpp">
+      <Filter>object\not inheritance\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="effect.cpp">
+      <Filter>visual effect\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="shadow.cpp">
+      <Filter>visual effect\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="smoke.cpp">
+      <Filter>visual effect\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="gauge.cpp">
+      <Filter>ui\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="homing.cpp">
+      <Filter>ui\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="fade.cpp">
+      <Filter>scene\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="particle.cpp">
+      <Filter>visual effect\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="attackchanger.cpp">
+      <Filter>event\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="countdown.cpp">
+      <Filter>event\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="decoration.cpp">
+      <Filter>event\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="item.cpp">
+      <Filter>event\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="itemdeliver.cpp">
+      <Filter>event\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="obsculate.cpp">
+      <Filter>event\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="pause.cpp">
+      <Filter>event\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="quit.cpp">
+      <Filter>event\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="ranking_data.cpp">
+      <Filter>event\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="score.cpp">
+      <Filter>event\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="LR_length.cpp">
+      <Filter>event\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="timer.cpp">
+      <Filter>event\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="camera.cpp">
+      <Filter>main\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="debugproc.cpp">
+      <Filter>main\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="input.cpp">
+      <Filter>main\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="light.cpp">
+      <Filter>main\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="main.cpp">
+      <Filter>main\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="manager.cpp">
+      <Filter>main\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="renderer.cpp">
+      <Filter>main\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="sound.cpp">
+      <Filter>main\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="textreader.cpp">
+      <Filter>main\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="texture.cpp">
+      <Filter>main\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="induction.cpp">
+      <Filter>event\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="polygonField.cpp">
+      <Filter>object\not inheritance\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="modeselectUI.cpp">
+      <Filter>ui\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="moveUI.cpp">
+      <Filter>ui\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="attackUI.cpp">
+      <Filter>ui\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="triangleframe.cpp">
+      <Filter>player\cpp</Filter>
+    </ClCompile>
+    <ClCompile Include="playermanager.cpp">
+      <Filter>player\cpp</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="enemy.h">
+      <Filter>enemy\h</Filter>
+    </ClInclude>
+    <ClInclude Include="enemy_bomb.h">
+      <Filter>enemy\h</Filter>
+    </ClInclude>
+    <ClInclude Include="enemy_burning.h">
+      <Filter>enemy\h</Filter>
+    </ClInclude>
+    <ClInclude Include="enemy_escapist.h">
+      <Filter>enemy\h</Filter>
+    </ClInclude>
+    <ClInclude Include="enemy_patrol.h">
+      <Filter>enemy\h</Filter>
+    </ClInclude>
+    <ClInclude Include="enemy_running.h">
+      <Filter>enemy\h</Filter>
+    </ClInclude>
+    <ClInclude Include="baseplayer.h">
+      <Filter>player\h</Filter>
+    </ClInclude>
+    <ClInclude Include="leftplayer.h">
+      <Filter>player\h</Filter>
+    </ClInclude>
+    <ClInclude Include="rightplayer.h">
+      <Filter>player\h</Filter>
+    </ClInclude>
+    <ClInclude Include="triangle.h">
+      <Filter>player\h</Filter>
+    </ClInclude>
+    <ClInclude Include="player_protocol.h">
+      <Filter>player\h</Filter>
+    </ClInclude>
+    <ClInclude Include="object.h">
+      <Filter>object\inheritance\h</Filter>
+    </ClInclude>
+    <ClInclude Include="object2D.h">
+      <Filter>object\inheritance\h</Filter>
+    </ClInclude>
+    <ClInclude Include="object2DAnim.h">
+      <Filter>object\inheritance\h</Filter>
+    </ClInclude>
+    <ClInclude Include="object3D.h">
+      <Filter>object\inheritance\h</Filter>
+    </ClInclude>
+    <ClInclude Include="objectBillboard.h">
+      <Filter>object\inheritance\h</Filter>
+    </ClInclude>
+    <ClInclude Include="objectBillboardAnim.h">
+      <Filter>object\inheritance\h</Filter>
+    </ClInclude>
+    <ClInclude Include="objectX.h">
+      <Filter>object\inheritance\h</Filter>
+    </ClInclude>
+    <ClInclude Include="number3D.h">
+      <Filter>object\not inheritance\h</Filter>
+    </ClInclude>
+    <ClInclude Include="number2D.h">
+      <Filter>object\not inheritance\h</Filter>
+    </ClInclude>
+    <ClInclude Include="polygon2D.h">
+      <Filter>object\not inheritance\h</Filter>
+    </ClInclude>
+    <ClInclude Include="polygon3D.h">
+      <Filter>object\not inheritance\h</Filter>
+    </ClInclude>
+    <ClInclude Include="credit.h">
+      <Filter>scene\h</Filter>
+    </ClInclude>
+    <ClInclude Include="game.h">
+      <Filter>scene\h</Filter>
+    </ClInclude>
+    <ClInclude Include="ranking.h">
+      <Filter>scene\h</Filter>
+    </ClInclude>
+    <ClInclude Include="result.h">
+      <Filter>scene\h</Filter>
+    </ClInclude>
+    <ClInclude Include="scene.h">
+      <Filter>scene\h</Filter>
+    </ClInclude>
+    <ClInclude Include="tutorial.h">
+      <Filter>scene\h</Filter>
+    </ClInclude>
+    <ClInclude Include="title.h">
+      <Filter>scene\h</Filter>
+    </ClInclude>
+    <ClInclude Include="creditUI.h">
+      <Filter>ui\h</Filter>
+    </ClInclude>
+    <ClInclude Include="gamesetUI.h">
+      <Filter>ui\h</Filter>
+    </ClInclude>
+    <ClInclude Include="generatorUI.h">
+      <Filter>ui\h</Filter>
+    </ClInclude>
+    <ClInclude Include="gameUI.h">
+      <Filter>ui\h</Filter>
+    </ClInclude>
+    <ClInclude Include="lifeUI.h">
+      <Filter>ui\h</Filter>
+    </ClInclude>
+    <ClInclude Include="rankingUI.h">
+      <Filter>ui\h</Filter>
+    </ClInclude>
+    <ClInclude Include="titleUI.h">
+      <Filter>ui\h</Filter>
+    </ClInclude>
+    <ClInclude Include="tutorialUI.h">
+      <Filter>ui\h</Filter>
+    </ClInclude>
+    <ClInclude Include="meshwall.h">
+      <Filter>mesh\h</Filter>
+    </ClInclude>
+    <ClInclude Include="meshcylinder.h">
+      <Filter>mesh\h</Filter>
+    </ClInclude>
+    <ClInclude Include="meshfield.h">
+      <Filter>mesh\h</Filter>
+    </ClInclude>
+    <ClInclude Include="model.h">
+      <Filter>object\not inheritance\h</Filter>
+    </ClInclude>
+    <ClInclude Include="motion.h">
+      <Filter>object\not inheritance\h</Filter>
+    </ClInclude>
+    <ClInclude Include="effect.h">
+      <Filter>visual effect\h</Filter>
+    </ClInclude>
+    <ClInclude Include="shadow.h">
+      <Filter>visual effect\h</Filter>
+    </ClInclude>
+    <ClInclude Include="smoke.h">
+      <Filter>visual effect\h</Filter>
+    </ClInclude>
+    <ClInclude Include="attackchanger.h">
+      <Filter>event\h</Filter>
+    </ClInclude>
+    <ClInclude Include="countdown.h">
+      <Filter>event\h</Filter>
+    </ClInclude>
+    <ClInclude Include="decoration.h">
+      <Filter>event\h</Filter>
+    </ClInclude>
+    <ClInclude Include="gauge.h">
+      <Filter>ui\h</Filter>
+    </ClInclude>
+    <ClInclude Include="homing.h">
+      <Filter>ui\h</Filter>
+    </ClInclude>
+    <ClInclude Include="item.h">
+      <Filter>event\h</Filter>
+    </ClInclude>
+    <ClInclude Include="itemdeliver.h">
+      <Filter>event\h</Filter>
+    </ClInclude>
+    <ClInclude Include="fade.h">
+      <Filter>scene\h</Filter>
+    </ClInclude>
+    <ClInclude Include="obsculate.h">
+      <Filter>event\h</Filter>
+    </ClInclude>
+    <ClInclude Include="pause.h">
+      <Filter>event\h</Filter>
+    </ClInclude>
+    <ClInclude Include="quit.h">
+      <Filter>event\h</Filter>
+    </ClInclude>
+    <ClInclude Include="ranking_data.h">
+      <Filter>event\h</Filter>
+    </ClInclude>
+    <ClInclude Include="timer.h">
+      <Filter>event\h</Filter>
+    </ClInclude>
+    <ClInclude Include="LR_length.h">
+      <Filter>event\h</Filter>
+    </ClInclude>
+    <ClInclude Include="score.h">
+      <Filter>event\h</Filter>
+    </ClInclude>
+    <ClInclude Include="particle.h">
+      <Filter>visual effect\h</Filter>
+    </ClInclude>
+    <ClInclude Include="camera.h">
+      <Filter>main\h</Filter>
+    </ClInclude>
+    <ClInclude Include="color.h">
+      <Filter>main\h</Filter>
+    </ClInclude>
+    <ClInclude Include="debugproc.h">
+      <Filter>main\h</Filter>
+    </ClInclude>
+    <ClInclude Include="input.h">
+      <Filter>main\h</Filter>
+    </ClInclude>
+    <ClInclude Include="light.h">
+      <Filter>main\h</Filter>
+    </ClInclude>
+    <ClInclude Include="main.h">
+      <Filter>main\h</Filter>
+    </ClInclude>
+    <ClInclude Include="manager.h">
+      <Filter>main\h</Filter>
+    </ClInclude>
+    <ClInclude Include="renderer.h">
+      <Filter>main\h</Filter>
+    </ClInclude>
+    <ClInclude Include="sound.h">
+      <Filter>main\h</Filter>
+    </ClInclude>
+    <ClInclude Include="textreader.h">
+      <Filter>main\h</Filter>
+    </ClInclude>
+    <ClInclude Include="texture.h">
+      <Filter>main\h</Filter>
+    </ClInclude>
+    <ClInclude Include="induction.h">
+      <Filter>event\h</Filter>
+    </ClInclude>
+    <ClInclude Include="polygonField.h">
+      <Filter>object\not inheritance\h</Filter>
+    </ClInclude>
+    <ClInclude Include="modeselectUI.h">
+      <Filter>ui\h</Filter>
+    </ClInclude>
+    <ClInclude Include="moveUI.h">
+      <Filter>ui\h</Filter>
+    </ClInclude>
+    <ClInclude Include="attackUI.h">
+      <Filter>ui\h</Filter>
+    </ClInclude>
+    <ClInclude Include="triangleframe.h">
+      <Filter>player\h</Filter>
+    </ClInclude>
+    <ClInclude Include="playermanager.h">
+      <Filter>player\h</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
